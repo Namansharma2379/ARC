@@ -1,15 +1,13 @@
 # Arc (Android, Kotlin + Jetpack Compose)
 
-[![Build APK](../../actions/workflows/build.yml/badge.svg)](../../actions/workflows/build.yml)
-
 Bring-your-own-key AI chat app. Providers: OpenAI, Anthropic, Google Gemini, OpenRouter, any OpenAI-compatible endpoint.
 
 ## Screenshots
 <p>
-  <img src="docs/screenshots/screen-1.jpg" width="150">
-  <img src="docs/screenshots/screen-2.jpg" width="150">
-  <img src="docs/screenshots/screen-4.jpg" width="150">
-  <img src="docs/screenshots/screen-5.jpg" width="150">
+  <img src="screen-1.jpg" width="150">
+  <img src="screen-2.jpg" width="150">
+  <img src="screen-4.jpg" width="150">
+  <img src="screen-5.jpg" width="150">
 </p>
 
 ## Open & run
